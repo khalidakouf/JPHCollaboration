@@ -1,0 +1,166 @@
+.admin-page .page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.admin-toolbar .nexus-input {
+  min-width: 220px;
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+  padding: 0;
+}
+
+.admin-table {
+  width: 100%;
+  margin: 0;
+  color: var(--text);
+}
+
+.admin-table thead th {
+  border-bottom: 1px solid var(--glass-border);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 1rem;
+}
+
+.admin-table tbody td {
+  border-bottom: 1px solid var(--glass-border);
+  padding: 0.9rem 1rem;
+  vertical-align: middle;
+}
+
+.admin-table tbody tr:hover {
+  background: rgba(124, 58, 237, 0.08);
+}
+
+.role-badge-pill {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.role-badge-pill.admin {
+  background: rgba(124, 58, 237, 0.35);
+  color: #c4b5fd;
+}
+
+.role-badge-pill.team_lead {
+  background: rgba(59, 130, 246, 0.35);
+  color: #93c5fd;
+}
+
+.role-badge-pill.employée {
+  background: rgba(249, 115, 22, 0.35);
+  color: #fdba74;
+}
+
+.role-badge-pill.stagiaire,
+.role-badge-pill.collaborator {
+  background: rgba(34, 197, 94, 0.35);
+  color: #86efac;
+}
+
+.status-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-badge.active {
+  color: #22c55e;
+}
+
+.status-badge.inactive {
+  color: #ef4444;
+}
+
+.admin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.btn-admin {
+  border: 1px solid var(--glass-border);
+  background: transparent;
+  color: var(--text-muted);
+  padding: 0.35rem 0.65rem;
+  border-radius: var(--radius);
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-admin:hover {
+  border-color: var(--purple);
+  color: var(--text);
+}
+
+.btn-admin.primary {
+  background: linear-gradient(135deg, var(--purple), var(--accent));
+  border: none;
+  color: #fff;
+}
+
+.btn-admin.danger:hover {
+  border-color: #ef4444;
+  color: #f87171;
+}
+
+.teams-hint {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.nexus-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+  padding: 1rem;
+}
+
+.nexus-modal {
+  width: 100%;
+  max-width: 480px;
+  padding: 1.5rem;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.nexus-modal h3 {
+  margin: 0 0 1.25rem;
+}
+
+.nexus-modal .modal-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+  margin-top: 1.25rem;
+}
+
+.form-check-label {
+  color: var(--text-muted);
+}
